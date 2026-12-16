@@ -6,44 +6,56 @@
 "use client";
 
 import Link from "next/link"
-import { usePathname } from "next/navigation";
+import { useState, useEffect } from "react";
 import { navbarStyles, commonStyles } from "../lib/styles";
 
 
 export default function Sidebar() {
-    //Determine the current path
-    const pathName = usePathname();
-
     //Constants used for navbar
     const navItems =  [
-        { name: "Home", href: "/"},
-        { name: 'Code', href: "/code"},
-        { name: 'Research', href: "/research"},
-        { name: 'Design', href: "/design"},
-        { name: 'Service', href: "/service"},
+        { name: "Home", href: "#home"},
+        { name: 'Code', href: "#code"},
+        { name: 'Research', href: "#research"},
+        { name: 'Design', href: "#design"},
+        { name: 'Service', href: "#service"},
     ];
 
+    //Track the current page
+    const [activePage, setActivePage] = useState("home");
 
+    //Add event listener to update state
+    useEffect(() => {
+        const updatePage = () => {
+        setActivePage(
+            window.location.hash.slice(1) || "home"
+        );
+        };
 
+        updatePage();
+
+        window.addEventListener("hashchange", updatePage);
+
+        return () => {
+        window.removeEventListener("hashchange", updatePage);
+        };
+    }, []);
 
     //Render the component
     return (
-        <aside className='flex flex-col gap-y-8 text-sm md:w-2/5'>
+        <aside className='flex flex-col gap-y-8 text-sm md:w-1/3 2xl:w-1/4'>
             {/* Navigation buttons */}
             <nav className='flex flex-row flex-wrap justify-start gap-x-2 gap-y-2'>
                 { navItems.map((item) => {
-                    const isActive = pathName === item.href;
-
                     return (
-                        <Link key={item.href} href={item.href}
+                        <a key={item.href} href={item.href}
                          className={`px-3 py-1 rounded-full
-                            ${isActive
+                            ${activePage == item.href.slice(1)
                             ? navbarStyles.navbarItemSelected
                             : navbarStyles.navbarItemNotSelected
                          }`}
                         >
                         {item.name}
-                        </Link>
+                        </a>
                     )
                 })
                 }

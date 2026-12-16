@@ -25,12 +25,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       </head>
       
       <body className={`min-h-full flex flex-col ${inter.className}`}>
-        <div className='flex flex-col md:flex-row md:gap-x-8 h-screen overflow-hidden px-4 py-4 sm:px-8 sm:py-8 md:px-12 md:py-12 lg:px-16 lg:py-12'>
+        <div className='flex flex-col md:flex-row md:gap-x-16 h-screen overflow-hidden px-4 py-4 sm:px-8 sm:py-8 md:px-12 md:py-12 lg:px-16 lg:py-12'>
           {/* Persistent sidebar */}
           <Sidebar />
 
           {/* Main page content that changes based on tab */}
-          <main className='flex-1 overflow-y-auto md:w-3/5'>
+          <main className='flex-1 overflow-y-auto md:w-2/3 2xl:w-3/4'>
             { children }
           </main>
         </div> 
