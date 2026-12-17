@@ -8,6 +8,7 @@
 import Link from "next/link"
 import { useState, useEffect } from "react";
 import { navbarStyles, commonStyles } from "../lib/styles";
+import Image from "next/image";
 
 
 export default function Sidebar() {
@@ -42,7 +43,10 @@ export default function Sidebar() {
 
     //Render the component
     return (
-        <aside className='flex flex-col gap-y-8 text-sm md:w-1/3 2xl:w-1/4'>
+        <aside className='flex flex-col gap-y-8 text-sm
+    w-full md:w-1/3 2xl:w-1/4
+    md:sticky md:top-12 md:self-start md:h-fit
+    tracking-tight'>
             {/* Navigation buttons */}
             <nav className='flex flex-row flex-wrap justify-start gap-x-2 gap-y-2'>
                 { navItems.map((item) => {
@@ -64,22 +68,24 @@ export default function Sidebar() {
 
 
             {/* Main text content */}
-            <div className='pl-3 flex flex-col gap-y-1 text-zinc-700'>
+            <div className='pl-3 flex flex-col gap-y-1 text-zinc-600'>
                 <p className='font-semibold'>Eugene Tang KangJie</p>
                 <p className=''>Research assistant at <Link href='https://www.renwenzhang.com/sweet-lab' className={ commonStyles.hyperlink } target="_blank">SWEET Lab</Link></p>
             </div>
 
             {/* Other text content */}
-            <p className='pl-3 text-zinc-700'>Currently understanding the risks of AI to parent-child relationships, and designing AI to alleviate loneliness among older adults.</p>
+            <p className='pl-3 text-zinc-600'>Currently understanding the risks of AI to parent-child relationships, and designing AI to alleviate loneliness among older adults.</p>
             
-            <p className='pl-3 text-zinc-700'>Previously at <Link href='https://shopee.sg/' className={ commonStyles.hyperlink }>Shopee</Link>, building client infrastructure modules for the iOS app used by 250M+ users.</p>
+            <p className='pl-3 text-zinc-600'>Previously at <Link href='https://shopee.sg/' className={ commonStyles.hyperlink }>Shopee</Link>, building client infrastructure modules for the native iOS app used by 250M+ users.</p>
 
 
             {/* Links */}
-            <div className='flex flex-row justify-start pl-3 text-zinc-500 gap-x-4'>
+            <div className={`pl-3 ${commonStyles.hyperlinkContainer}`}>
                 <Link href='https://www.linkedin.com/in/eugenetangkj/' className={ commonStyles.hyperlink } target="_blank">LinkedIn <span>↗</span></Link>
                 <Link href='mailto:eugenetangkangjie@gmail.com' className={ commonStyles.hyperlink } target="_blank">Get in touch <span>↗</span></Link>
             </div>
+
+            <Image src='/smiley-tech-design.gif' alt='Smiley face' width={200} height={200}/>
 
         </aside>
 

@@ -7,7 +7,7 @@
 import { useState, useEffect } from "react";
 import { Home } from "../../components/pages/Home";
 
-export default function MainContent() {
+export default function Page() {
 	//Constant to represent the hashes used
 	const pages: Record<string, React.ReactNode> = {
 		home: <Home />

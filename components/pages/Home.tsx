@@ -3,8 +3,33 @@
  * Displays information about myself.
  */
 
+import Image from "next/image"
+import { Experience } from "./Experience"
+
 export function Home() {
     return (
-        <div>Home</div>
+        <div className='flex flex-col gap-y-8 py-1 pl-3'>
+            <h6 className=' text-zinc-600 text-sm'>Welcome to my site!</h6>
+
+            <h1 className='font-medium text-3xl md:text-4xl text-zinc-800'>I make the world a better place through tech and design.</h1>
+
+            <p className='text-zinc-600'>I am a software engineer and human-computer interaction (HCI) researcher, whose work lies in the intersection of technology, design, and social science. I see technology as a tool for improving people's lives, and I am particularly interested in how it can be thoughtfully designed to address real-world needs and challenges. I identify social problems grounded in my own experiences and observations of the world around me. These act as inspirations for me to explore design opportunities and build systems to tackle unaddressed needs in the community. 💙💛</p>
+
+            
+
+            <Experience />
+
+            
+
+
+
+
+
+           
+
+
+            
+
+        </div>
     )
 }
