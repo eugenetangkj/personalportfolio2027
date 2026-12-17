@@ -22,6 +22,14 @@ type CodingProject = {
     resourceLinks: ResourceLink[];
 }
 
+type ResearchProject = {
+    title: string;
+    firstAuthor: string;
+    authors: string;
+    publication: string;
+    resourceLinks: ResourceLink[];
+}
+
 
 
 export const experiencesContent: Experience[] = [
@@ -369,3 +377,39 @@ export const codingProjectsContent : CodingProject[] = [
         ]
     }
 ]
+
+export const researchProjectsContent: ResearchProject[] = [
+    {
+        title: "Learn AI with AI: Designing Conversational Agents to Support Older Adults in Learning about AI",
+        firstAuthor: "Eugene Tang KangJie",
+        authors: "Tianqi Song, Mengqi Shi, Yi-Chieh Lee",
+        publication: "IJHCS 2026 - Full Paper",
+        resourceLinks: [
+            {
+                label: "Paper",
+                url: "https://www.sciencedirect.com/science/article/pii/S1071581926002284"
+            },
+            { 
+                label: "Graphic",
+                url: "https://drive.google.com/file/d/1MEYOhWFwN2rrGitn3Eo1itHlrnDgmZub/view?usp=sharing"
+            }
+        ]
+    },
+    {
+        title: "AI Literacy Education for Older Adults: Motivations, Challenges and Preferences",
+        firstAuthor: "Eugene Tang KangJie",
+        authors: "Tianqi Song, Zicheng Zhu, Jingshu Li, Yi-Chieh Lee",
+        publication: "CHI 2025 - Extended Abstract",
+        resourceLinks: [
+            {
+                label: "Paper",
+                url: "https://doi.org/10.1145/3706599.3720033"
+            },
+            {
+                label: "Graphic",
+                url: "https://drive.google.com/file/d/1-T1SC_2cHnepiQgVTcV4m05tCWgR-p8G/view?usp=sharing"
+            }
+        ]
+    }
+
+];

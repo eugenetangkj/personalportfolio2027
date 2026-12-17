@@ -11,7 +11,9 @@ import { codingProjectsContent } from "../../constants/content";
 export function Code() {
     return (
         <div className='flex flex-col gap-y-8 py-1 pl-3'>
-            <h6 className={`${commonStyles.contentText}`}>My coding projects</h6>
+            <p className='text-zinc-600'>I explore projects across web, mobile, and game development. I am particularly passionate about building systems that address real-world problems faced by the people around me and the wider community.</p>
+
+            <h6 className={`${commonStyles.contentText} font-semibold`}>My Coding Projects</h6>
 
             <div className='flex flex-col gap-y-4'>
                 {

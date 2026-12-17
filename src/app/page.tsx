@@ -7,12 +7,14 @@
 import { useState, useEffect } from "react";
 import { Home } from "../../components/pages/Home";
 import { Code } from "../../components/pages/Code";
+import { Research } from "../../components/pages/Research";
 
 export default function Page() {
 	//Constant to represent the hashes used
 	const pages: Record<string, React.ReactNode> = {
 		home: <Home />,
-		code: <Code />
+		code: <Code />,
+		research: <Research />
 	};
 
 
