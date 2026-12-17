@@ -24,6 +24,12 @@ export default function Page() {
 		const updatePage = () => {
 			const hash = window.location.hash.slice(1);
 			setCurrentPage(hash || "home");
+
+			//Scroll to the top
+			window.scrollTo({
+            	top: 0,
+            	behavior: "smooth"
+        	});
 		}
 
 		//Runs once when the component mounts

@@ -26,7 +26,7 @@ export function Code() {
                                     <Image src={ project.imagePath } alt={ project.title } width={200} height={200} className='self-start w-50 md:w-40 lg:w-50 xl:w-54 rounded-lg'/>
 
                                     {/* Content */}
-                                    <div className='flex flex-col gap-y-4'>
+                                    <div className='flex flex-col gap-y-4 justify-between'>
                                         <div className='flex flex-col gap-y-1'>
                                             <p className={`${commonStyles.contentTitle}`}>{ project.title }</p>
                                             <p className={`${commonStyles.contentText}`}>{ project.description }</p>
