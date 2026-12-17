@@ -15,6 +15,13 @@ type ResourceLink = {
     url: string;
 };
 
+type CodingProject = {
+    title: string;
+    description: string;
+    imagePath: string;
+    resourceLinks: ResourceLink[];
+}
+
 
 
 export const experiencesContent: Experience[] = [
@@ -105,3 +112,260 @@ export const recognitionsContent : string[] = [
     "Judge's Choice: NUS Computing CP2106 Independent Software Development Project",
     "National Youth Achievement Award (Gold): NYAA"
 ];
+
+
+export const codingProjectsContent : CodingProject[] = [
+    {
+        title: "Just Yap!",
+        description: "Singaporeans often complain on online social media platforms. However, these platforms are often oversaturated with irrelevant content. Just Yap! is a web app that uses real-time social media data, AI, and interactive visuals to surface citizen complaints, uncover trends, and help government agencies make citizen-driven decisions.",
+        imagePath: "/codingprojects/justyap.webp",
+        resourceLinks: [
+            {
+                label: "GitHub",
+                url: "https://github.com/eugenetangkj/CS3203_3_Frontend"
+            },
+            {
+                label: "Website",
+                url: "https://justyapp.vercel.app/"
+            },
+            {
+                label: "Poster",
+                url: "https://imgur.com/lt2rh9O"
+            },
+            {
+                label: "Video",
+                url: "https://www.youtube.com/watch?v=fme-Ay3UhlQ"
+            }
+        ]
+    },
+    {
+        title: "Good Goods",
+        description: "Singaporeans recognise the importance of social enterprises and are willing to support them, but finding these businesses remains a significant challenge. Good Goods is a RAG-powered discovery platform that makes it easier for consumers to discover social enterprises based on their product needs.",
+        imagePath: "/codingprojects/goodgoods.webp",
+        resourceLinks: [
+            {
+                label: "GitHub",
+                url: "https://github.com/eugenetangkj/good-goods"
+            },
+            {
+                label: "Website",
+                url: "https://goodgoods.vercel.app/"
+            }
+        ]
+    },
+    {
+        title: "Computer, Easy Lah!",
+        description: "Older adults in foundational computer classes lack a guided, structured, and safe environment to practice outside of class. Computer, Easy Lah! is an initiative that provides an interactive learning platform for older adults to recap and practice the content taught in classes.",
+        imagePath: "/codingprojects/cel.webp",
+        resourceLinks: [
+            {
+                label: "GitHub",
+                url: "https://github.com/eugenetangkj/computereasylah"
+            },
+            {
+                label: "Website",
+                url: "https://computereasylah.vercel.app/home"
+            },
+            {
+                label: "Report",
+                url: "https://drive.google.com/file/d/1FGqIKk6Bs9N6xLL4YPxFLb2dhNYuqj_D/view?usp=sharing"
+            },
+
+        ]
+    },
+    {
+        title: "Playbits",
+        description: "Traditional educational content formats, such as lengthy, text-heavy notes, are often less effective for learning among students with ADHD. Playbits is an AI-powered educational platform that transforms traditional, text-based educational content into interactive, bite-sized revision flows.",
+        imagePath: "/codingprojects/playbits.webp",
+        resourceLinks: [
+            {
+                label: "GitHub",
+                url: "https://github.com/eugenetangkj/playbits-frontend"
+            },
+            {
+                label: "Website",
+                url: "https://playbitss-frontend.vercel.app/"
+            },
+            {
+                label: "Devpost",
+                url: "https://devpost.com/software/playbits-3nldkb"
+            },
+            {
+                label: "Slides",
+                url: "https://drive.google.com/file/d/1u69gkvjbrBVmPn_E4lC2KH3JK4KpkCLl/view?usp=sharing"
+            },
+
+        ]
+    },
+    {
+        title: "ITS Automated Testing Engine",
+        description: "The Intelligent Tutoring System (ITS), developed at the Programming Languages and Software Engineering lab at NUS Computing, lacks an automated robust tool to validate its correctness. We developed an automated tool that uses metamorphic testing, modifying base programs into semantically equivalent ones for bug detection.",
+        imagePath: "/codingprojects/automated-testing-engine.webp",
+        resourceLinks: [
+            {
+                label: "GitHub",
+                url: "https://github.com/eugenetangkj/automated-testing-engine"
+            },
+            {
+                label: "Report",
+                url: "https://drive.google.com/file/d/1joECPLurtMKJaCMSh3EGzQ-k1OD-6axp/view?usp=sharing"
+            },
+            {
+                label: "Slides",
+                url: "https://drive.google.com/file/d/1cQyXycC204YvFOlOkbM2NV0cHbpeQs4T/view?usp=sharing"
+            },
+
+        ]
+    },
+    {
+        title: "Work Live Digital Website",
+        description: "A brand new website for Work Live Digital, a social impact initiative that provides free basic computer workshops to older adults.",
+        imagePath: "/codingprojects/wld-website.webp",
+        resourceLinks: [
+            {
+                label: "Website",
+                url: "https://worklivedigital.vercel.app/"
+            }
+        ]
+    },
+    {
+        title: "Shooting Portals",
+        description: "Shooting Portals is a PC 2D puzzle-based platformer. The game revolves around Pulse, an inventor residing in the Portal Galaxy. His dog, Orbit, accidentally entered into an unknown galaxy. Hence, it is up to you to rescue Orbit.",
+        imagePath: "/codingprojects/shooting-portals.webp",
+        resourceLinks: [
+            {
+                label: "GitHub",
+                url: "https://github.com/eugenetangkj/shooting-portals"
+            },
+            {
+                label: "Game",
+                url: "https://play.unity.com/en/games/b8323807-d21e-41ea-be07-df6772997bdd/shooting-portals"
+            },
+            {
+                label: "Report",
+                url: "https://drive.google.com/file/d/11h6WRXqXDVpQG3aI2ndPNVduVhvQHkQb/view?usp=sharing"
+            },
+            {
+                label: "Video",
+                url: "https://drive.google.com/file/d/1MleumkdFqX2PaIDkdod2K9Xsbv8X6CP_/view?usp=sharing"
+            },
+        ], 
+    },
+    {
+        title: "Roar of the Dinosaur",
+        description: "Help Rex, the leader of the dinosaurs, save the Dinosaur Galaxy from an incoming meteor, using his platform-spawning mechanics.",
+        imagePath: "/codingprojects/roar-of-the-dinosaur.webp",
+        resourceLinks: [
+            {
+                label: "Game",
+                url: "https://gx.games/games/rryabp/roar-of-the-dinosaur/tracks/7ad14fa6-402a-4c27-9233-2eacb1d1305a/"
+            },
+            {
+                label: "Report",
+                url: "https://drive.google.com/file/d/1wYb7FbXSC6W-Wh4Q7zeqfiAHVOrmdi1y/view?usp=sharing"
+            },
+            {
+                label: "Video",
+                url: "https://youtu.be/CWsUNjrUly8"
+            },
+        ], 
+    },
+    {
+        title: "Finterest",
+        description: "Financial articles can be lengthy and difficult to understand. Finterest allows you to chat with AI to gain deeper insights about financial articles, and generate summaries of articles.",
+        imagePath: "/codingprojects/finterest.webp",
+        resourceLinks: [
+            {
+                label: "GitHub",
+                url: "https://github.com/eugenetangkj/finterest-cs3216"
+            },
+            {
+                label: "Website",
+                url: "https://finterest3216.vercel.app/"
+            },
+        ], 
+    },
+    {
+        title: "NeatNotes",
+        description: "A notes-taking Android mobile application that provide features such as user authentication, notes-taking and PDF generation.",
+        imagePath: "/codingprojects/neatnotes.webp",
+        resourceLinks: [
+            {
+                label: "GitHub",
+                url: "https://github.com/eugenetangkj/neatnotes"
+            },
+            {
+                label: "Figma",
+                url: "https://www.figma.com/file/PPykJwYKVNBqVYFTJwzMPw/NeatNotes?type=design&node-id=0%3A1&t=9VcbUMcaPIIuP8sx-1"
+            },
+            {
+                label: "Video",
+                url: "https://www.youtube.com/watch?v=PKrr3AFPh2I"
+            },
+        ]
+    },
+    {
+        title: "InternBuddy",
+        description: "Computing undergraduates have to manage multiple internship applications at once. InternBuddy is a desktop application to help them systematically track and manage internship applications.",
+        imagePath: "/codingprojects/internbuddy.webp",
+        resourceLinks: [
+            {
+                label: "GitHub",
+                url: "https://github.com/eugenetangkj/internbuddy"
+            },
+            {
+                label: "Website",
+                url: "https://ay2223s2-cs2103t-t14-3.github.io/tp/"
+            },
+        ]
+    },
+    {
+        title: "BooBot",
+        description: "A text-based GUI task manager application that helps you to keep track of your tasks, saving time and ensuring that you are on track.",
+        imagePath: "/codingprojects/boobot.webp",
+        resourceLinks: [
+            {
+                label: "GitHub",
+                url: "https://github.com/eugenetangkj/boobot"
+            },
+            {
+                label: "Website",
+                url: "https://eugenetangkj.github.io/boobot/"
+            },
+        ]
+    },
+    {
+        title: "MdNotes",
+        description: "A desktop web application that allows you to create and preview notes in Markdown.",
+        imagePath: "/codingprojects/mdnotes.webp",
+        resourceLinks: [
+            {
+                label: "GitHub",
+                url: "https://github.com/eugenetangkj/mdnotes"
+            },
+            {
+                label: "Website",
+                url: "https://mdnotes-docs.netlify.app/"
+            },
+            {
+                label: "Figma",
+                url: "https://www.figma.com/file/V9vrHPMETXE0PbabuL5yrH/MdNotes"
+            }
+        ]
+    },
+    {
+        title: "mood",
+        description: "A personal journal web application that allows you to create and edit journal entries, upload images, meditate and view profile information.",
+        imagePath: "/codingprojects/mood.webp",
+        resourceLinks: [
+            {
+                label: "GitHub",
+                url: "https://github.com/eugenetangkj/mood"
+            },
+            {
+                label: "Video",
+                url: "https://www.youtube.com/watch?v=1PuJjJNb6qI&feature=youtu.be"
+            }
+        ]
+    }
+]
