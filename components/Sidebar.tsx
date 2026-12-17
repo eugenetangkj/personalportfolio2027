@@ -74,9 +74,9 @@ export default function Sidebar() {
             </div>
 
             {/* Other text content */}
-            <p className='pl-3 text-zinc-600'>Currently understanding the risks of AI to parent-child relationships, and designing AI to alleviate loneliness among older adults.</p>
+            <p className={`pl-3 ${commonStyles.contentText}`}>Currently understanding the risks of AI to parent-child relationships, and designing AI to alleviate loneliness among older adults.</p>
             
-            <p className='pl-3 text-zinc-600'>Previously at <Link href='https://shopee.sg/' className={ commonStyles.hyperlink }>Shopee</Link>, building client infrastructure modules for the native iOS app used by 250M+ users.</p>
+            <p className={`pl-3 ${commonStyles.contentText}`}>Previously at <Link href='https://shopee.sg/' className={ commonStyles.hyperlink }>Shopee</Link>, building client infrastructure modules for the native iOS app used by 250M+ users.</p>
 
 
             {/* Links */}
@@ -85,7 +85,7 @@ export default function Sidebar() {
                 <Link href='mailto:eugenetangkangjie@gmail.com' className={ commonStyles.hyperlink } target="_blank">Get in touch <span>↗</span></Link>
             </div>
 
-            <Image src='/smiley-tech-design.gif' alt='Smiley face' width={200} height={200}/>
+            <Image src='/smiley-tech-design.webp' alt='Smiley face' width={200} height={200}/>
 
         </aside>
 

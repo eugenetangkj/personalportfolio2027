@@ -93,5 +93,15 @@ export const experiencesContent: Experience[] = [
 
         ]
     },
+];
 
-]
+export const recognitionsContent : string[] = [
+    "3rd prize: NUS LifeHack 2025",
+    "Dean's list: NUS Computing AY21/22 Sem 2, AY22/23 Sem 2, AY23/24 Sem 1, AY23/24 Sem 2, AY24/25 Sem 2",
+    "Innovative Open-Source Excellence Award, Video and Marketing Excellence Award, and Best Project Award for CS3203 Software Engineering Project (Platinum): NUS Computing 26th STePS",
+    "Top Students: NUS Computing CS4218 Software Testing, CS2109S Introduction to AI and Machine Learning, CS3240 Interaction Design",
+    "Software Engineering Focus Area (Distinction): NUS Computing",
+    "Orbital Best Adviser: NUS Computing CP2106 Independent Software Development Project",
+    "Judge's Choice: NUS Computing CP2106 Independent Software Development Project",
+    "National Youth Achievement Award (Gold): NYAA"
+];
