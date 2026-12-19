@@ -9,7 +9,7 @@ import { Recognition } from "./Recognition"
 
 export function Home() {
     return (
-        <div className='flex flex-col gap-y-8 py-1 pl-3'>
+        <div className='flex flex-col gap-y-8 py-1 px-3'>
             <h6 className={`${commonStyles.contentText}`}>Welcome to my site!</h6>
 
             <h1 className={`${commonStyles.pageTitle}`}>I make the world a better place through tech and design.</h1>

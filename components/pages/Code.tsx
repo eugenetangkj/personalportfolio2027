@@ -5,12 +5,12 @@
 import Image from "next/image";
 import Link from "next/link";
 import { commonStyles } from "../../lib/styles"
-import { codingProjectsContent } from "../../constants/content";
+import { codingProjectsContent } from "../../lib/content";
 
 
 export function Code() {
     return (
-        <div className='flex flex-col gap-y-8 py-1 pl-3'>
+        <div className='flex flex-col gap-y-8 py-1 px-3'>
             <p className='text-zinc-600'>I explore projects across web, mobile, and game development. I am particularly passionate about building systems that address real-world problems faced by the people around me and the wider community.</p>
 
             <h6 className={`${commonStyles.contentText} font-semibold`}>My Coding Projects</h6>

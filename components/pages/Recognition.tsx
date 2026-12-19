@@ -2,7 +2,7 @@
  * Recognition section in the homepage, used to display recognitions
  */
 
-import { recognitionsContent } from "../../constants/content";
+import { recognitionsContent } from "../../lib/content";
 import { commonStyles } from "../../lib/styles";
 
 export function Recognition() {

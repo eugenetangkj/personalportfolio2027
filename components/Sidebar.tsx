@@ -85,7 +85,7 @@ export default function Sidebar() {
                 <Link href='mailto:eugenetangkangjie@gmail.com' className={ commonStyles.hyperlink } target="_blank">Get in touch <span>↗</span></Link>
             </div>
 
-            <Image src='/smiley-tech-design.webp' alt='Smiley face' width={200} height={200}/>
+            <Image src='/smiley-tech-design.webp' alt='Smiley face' width={200} height={200} loading="eager"/>
 
         </aside>
 

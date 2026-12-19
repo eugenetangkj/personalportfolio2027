@@ -2,35 +2,7 @@
  * Typescript file that contains the text content to be displayed in the site
  */
 
-
-type Experience = {
-    role: string;
-    date: string;
-    descriptions: string[];
-    resourceLinks?: ResourceLink[];
-};
-
-type ResourceLink = {
-    label: string;
-    url: string;
-};
-
-type CodingProject = {
-    title: string;
-    description: string;
-    imagePath: string;
-    resourceLinks: ResourceLink[];
-}
-
-type ResearchProject = {
-    title: string;
-    firstAuthor: string;
-    authors: string;
-    publication: string;
-    resourceLinks: ResourceLink[];
-}
-
-
+import { Experience, CodingProject, ResearchProject, DigitalArtProject } from "./types";
 
 export const experiencesContent: Experience[] = [
     {
@@ -120,7 +92,6 @@ export const recognitionsContent : string[] = [
     "Judge's Choice: NUS Computing CP2106 Independent Software Development Project",
     "National Youth Achievement Award (Gold): NYAA"
 ];
-
 
 export const codingProjectsContent : CodingProject[] = [
     {
@@ -413,3 +384,70 @@ export const researchProjectsContent: ResearchProject[] = [
     }
 
 ];
+
+export const digitalArtProjectsContent: DigitalArtProject[] = [
+    {
+        title: "The Little Woodland",
+        coverImagePath: "/designprojects/the-little-woodland/the-little-woodland-image-cover.svg",
+        description:"A cute, playful illustrated character concept following four forest friends - Froggy, Foxy, Beary, Rabbity. I drew them with sticker craft in mind and conceptualize my art around different themes.",
+        imagePaths: [
+            "/designprojects/the-little-woodland/the-little-woodland-image-cover.svg",
+            "/designprojects/the-little-woodland/the-little-woodland-image-1.svg",
+            "/designprojects/the-little-woodland/the-little-woodland-image-2.svg",
+            "/designprojects/the-little-woodland/the-little-woodland-image-3.svg",
+            "/designprojects/the-little-woodland/the-little-woodland-image-4.svg",
+            "/designprojects/the-little-woodland/the-little-woodland-image-5.svg"
+        ]
+    },
+    {
+        title: "Mocha Dandan",
+        coverImagePath: "/designprojects/mocha-dandan/mocha-dandan-image-cover.svg",
+        description:"I love the Mocha Dandan sticker pack that is popular on Telegram and Wechat! Hence, I drew more illustrations of Mocha Dandan using my own inspirations. Oh, and don't forget about Mocha Dandan's best friend, the bear!",
+        imagePaths: [
+            "/designprojects/mocha-dandan/mocha-dandan-image-cover.svg",
+            "/designprojects/mocha-dandan/mocha-dandan-image-1.svg",
+            "/designprojects/mocha-dandan/mocha-dandan-image-2.svg",
+            "/designprojects/mocha-dandan/mocha-dandan-image-3.svg",
+            "/designprojects/mocha-dandan/mocha-dandan-image-4.svg",
+        ]
+    },
+    {
+        title: "Brawl Stars Fanart Concepts",
+        coverImagePath: "/designprojects/brawl-stars/brawl-stars-image-cover.svg",
+        description:"One of my favorite games is Brawl Stars! These are some of my illustrations and concept art for the game.",
+        imagePaths: [
+            "/designprojects/brawl-stars/brawl-stars-image-cover.svg",
+            "/designprojects/brawl-stars/brawl-stars-image-1.svg",
+            "/designprojects/brawl-stars/brawl-stars-image-2.svg",
+            "/designprojects/brawl-stars/brawl-stars-image-3.svg",
+            "/designprojects/brawl-stars/brawl-stars-image-5.svg",
+            "/designprojects/brawl-stars/brawl-stars-image-6.svg",
+            "/designprojects/brawl-stars/brawl-stars-image-7.svg",
+            "/designprojects/brawl-stars/brawl-stars-image-8.svg",
+        ]
+    },
+    {
+        title: "Disney Fanart Concepts",
+        coverImagePath: "/designprojects/disney/disney-image-cover.svg",
+        description:"I am a huge fan of Disney since young. Their work has always been amazing, and I love their combination of animation and storytelling.",
+        imagePaths: [
+            "/designprojects/disney/disney-image-cover.svg",
+            "/designprojects/disney/disney-image-1.svg",
+            "/designprojects/disney/disney-image-2.svg",
+            "/designprojects/disney/disney-image-3.svg",
+            "/designprojects/disney/disney-image-4.svg",
+        ]
+    },
+    {
+        title: "The Little Fruits",
+        coverImagePath: "/designprojects/the-little-fruits/the-little-fruits-image-cover.svg",
+        description:"Fruits with a personality! I drew this family of cute fruits where each are unique.",
+        imagePaths: [
+            "/designprojects/the-little-fruits/the-little-fruits-image-cover.svg",
+            "/designprojects/the-little-fruits/the-little-fruits-image-1.svg",
+            "/designprojects/the-little-fruits/the-little-fruits-image-2.svg"
+        ]
+    },
+ 
+   
+]

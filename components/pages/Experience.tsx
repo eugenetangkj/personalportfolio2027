@@ -3,7 +3,7 @@
  */
 
 import Link from "next/link";
-import { experiencesContent } from "../../constants/content";
+import { experiencesContent } from "../../lib/content";
 import { commonStyles } from "../../lib/styles";
 
 export function Experience() {
