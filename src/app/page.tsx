@@ -9,6 +9,7 @@ import { Home } from "../../components/pages/Home";
 import { Code } from "../../components/pages/Code";
 import { Research } from "../../components/pages/Research";
 import { Design } from "../../components/pages/Design";
+import { Service } from "../../components/pages/Service";
 
 export default function Page() {
 	//Constant to represent the hashes used
@@ -16,7 +17,8 @@ export default function Page() {
 		home: <Home />,
 		code: <Code />,
 		research: <Research />,
-		design: <Design />
+		design: <Design />,
+		service: <Service />
 	};
 
 

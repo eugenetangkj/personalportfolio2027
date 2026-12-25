@@ -2,7 +2,7 @@
  * Typescript file that contains the text content to be displayed in the site
  */
 
-import { Experience, CodingProject, ResearchProject, DigitalArtProject } from "./types";
+import { Experience, CodingProject, ResearchProject, DigitalArtProject, ServiceExperience } from "./types";
 
 export const experiencesContent: Experience[] = [
     {
@@ -83,6 +83,7 @@ export const experiencesContent: Experience[] = [
 ];
 
 export const recognitionsContent : string[] = [
+    "Special Recognition for Outstanding Review: DIS 2026",
     "3rd prize: NUS LifeHack 2025",
     "Dean's list: NUS Computing AY21/22 Sem 2, AY22/23 Sem 2, AY23/24 Sem 1, AY23/24 Sem 2, AY24/25 Sem 2",
     "Innovative Open-Source Excellence Award, Video and Marketing Excellence Award, and Best Project Award for CS3203 Software Engineering Project (Platinum): NUS Computing 26th STePS",
@@ -510,4 +511,106 @@ export const uxDesignProjectsContent : CodingProject[] = [
         ]
     },
     
+]
+
+export const academicServicesContent : ServiceExperience[] = [
+    {
+        role: "Reviewer, DIS 2026",
+        date: "Mar 26",
+        description: "Reviewed submissions on ageing for DIS 2026, and was awarded Special Recognition for Outstanding Review."
+    },
+    {
+        role: "Teaching Assistant, National University of Singapore CS4218 Software Testing",
+        date: "Jan 25 - May 25",
+        description: "Assisted in grading coursework for 150 students, enhanced course materials, including tutorial questions and lecture slides, and actively supported student learning by responding to queries.",
+    },
+    {
+        role: "Advisor, National University of Singapore CP2106 Independent Software Development Project",
+        date: "Jan 25 - May 25",
+        description: "Mentored 11 teams of Year 1 undergraduates over a 3-month software engineering project. I enabled all teams to successfully complete the programme with 3 teams achieving Artemis (Extreme), the highest level of distinction. In recognition of my contributions, I was honoured with the Best Advisor Award.",
+    }
+]
+
+export const communityServicesContent : ServiceExperience[] = [
+    {
+        role: "GoldenBites",
+        date: "Nov 26 - Jan 27",
+        description: "Volunteered at nutrition workshops held for seniors at THK Ang Mo Kio to learn about healthy eating habits."
+    },
+    {
+        role: "Build for Good: Tech Made Simple with OGP Community",
+        date: "Oct 26",
+        description: "Interacted and taught seniors at Pek Kio Community Centre how to use Google Gemini and Google Translate."
+    },
+    {
+        role: "The Levelled Field",
+        date: "Nov 25 - Dec 25",
+        description: "Supported learners with intellectual disabilities in ChatGPT lessons."
+    },
+    {
+        role: "Project RAYS with Rare Disorders Society Singapore",
+        date: "Jun 25",
+        description: "Befriended individuals with rare disorders for arts and game sessions.",
+    },
+    {
+        role: "Care Corner",
+        date: "Jun 25",
+        description: "Taught basic Scratch programming to primary school children.",
+    },
+    {
+        role: "Paint-A-Home XXIV @ Hougang",
+        date: "Jul 24",
+        description: "Repainted a residential flat for Paint-A-Home XXIV @ Hougang.",
+    },
+    {
+        role: "Muscular Dystrophy Association (Singapore)",
+        date: "Jun 24, Jun 25",
+        description: "Faciliated overnight camps organised for children.",
+    },
+    {
+        role: "Family Central",
+        date: "Dec 23 - Feb 24",
+        description: "Designed and faciliated a workshop on Google Gemini for 80 older adults.",
+        resourceLinks: [
+            {
+                label: "Affirmation Letter",
+                url: "https://drive.google.com/file/d/13IGEfFVbVcrnagc7MOQgUgafsFGSEgLC/view?usp=sharing"
+            },
+            {
+                label: "Workshop Slides",
+                url: "https://www.canva.com/design/DAF4DHh6mOQ/RN-F0iLIKVB3h6P2N9cNiw/edit?utm_content=DAF4DHh6mOQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton"
+            }
+        ]
+    },
+    {
+        role: "CampusImpact",
+        date: "Oct 22 - Dec 22",
+        description: "Planned and conducted academic and enrichment activities for a Primary 4 student.",
+    },
+    {
+        role: "Work Live Digital",
+        date: "Dec 21 - Aug 24",
+        description: "Curated educational booklets on basic computer usage, faciliated computer classes for older adults, and developed a website for Work Live Digital.",
+    },
+    {
+        role: "CDAC Singapore",
+        date: "Feb 20 - Oct 20",
+        description: "Provided academic support in Mathematics and Science to a Primary 6 student.",
+    },
+    {
+        role: "Prison Fellowship Singapore",
+        date: "Feb 20 - Oct 20",
+        description: "Led a team of 5 to provide weekly tuition support and organise enrichment activities.",
+        resourceLinks: [
+            {
+                label: "Testimonial",
+                url: "https://drive.google.com/file/d/1gxwjOfSOZyAQnCoEh3Fh7czIlcuQVuUx/view?usp=sharing"
+            }
+        ]
+    },
+
+
+
+    
+
 ]

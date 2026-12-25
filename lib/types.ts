@@ -42,3 +42,10 @@ export type UXDesignProject = {
     imagePath: string;
     resourceLinks: ResourceLink[];
 }
+
+export type ServiceExperience = {
+    role: string;
+    date: string;
+    description: string;
+    resourceLinks?: ResourceLink[]
+}
