@@ -10,7 +10,7 @@ import { TableWithImage } from "../helper/TableWithImage";
 export function Design() {
     return (
         <div className='flex flex-col gap-y-8 py-1 px-3'>
-            <h3 className='text-zinc-600'>I explore digital art and UX design in my free time, allowing me to bring both creative and user-centered perspectives into my digital products and research projects. Beyond creating visually engaging designs, I apply my illustration skills and UX knowledge to develop solutions that are grounded in users' needs.</h3>
+            <h3 className='text-zinc-600'>I dabble with UX design and digital art in my free time, allowing me to bring both creative and user-centered perspectives into my digital products and research projects. Beyond creating visually engaging designs, I apply my illustration skills and UX knowledge to develop solutions that are grounded in users' needs.</h3>
 
             <h6 className={`${commonStyles.contentText} font-semibold`}>My UX Design Projects</h6>
             <TableWithImage projects={ uxDesignProjectsContent } />

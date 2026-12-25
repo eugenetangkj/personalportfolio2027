@@ -10,7 +10,7 @@ import { researchProjectsContent } from "../../lib/content";
 export function Research() {
     return (
         <div className='flex flex-col gap-y-8 py-1 px-3'>
-            <h3 className='text-zinc-600'>My research explores AI in vulnerable communities, particularly older adults and children. I am interested in understanding how AI can be designed and leveraged to benefit these communities, while criticially examining the risks and challenges it may introduce.</h3>
+            <h3 className='text-zinc-600'>My research explores AI in vulnerable communities, particularly older adults and children. I am interested in understanding how AI can be designed and leveraged to benefit these communities, while criticially examining the risks and challenges it may introduce. I am currently working in the <Link href="https://www.renwenzhang.com/sweet-lab" className={commonStyles.hyperlink} target="_blank">SWEET Lab</Link> at the Nanyang Technological University of Singapore. I previously worked in the <Link href="https://www.ai4sg.org/" className={commonStyles.hyperlink} target="_blank">AI4SG Lab</Link> at the National University of Singapore. </h3>
 
             <h6 className={`${commonStyles.contentText} font-semibold`}>My Research Projects</h6>
 

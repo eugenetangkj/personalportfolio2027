@@ -268,7 +268,7 @@ export const codingProjectsContent : ProjectWithImage[] = [
     },
     {
         title: "NeatNotes",
-        description: "A notes-taking Android mobile application that provide features such as user authentication, notes-taking and PDF generation.",
+        description: "A notes-taking Android mobile application that provide features such as user authentication, notes-taking, and PDF generation.",
         imagePath: "/codingprojects/neatnotes.webp",
         resourceLinks: [
             {
@@ -420,7 +420,7 @@ export const digitalArtProjectsContent: DigitalArtProject[] = [
     {
         title: "Brawl Stars Fanart Concepts",
         coverImagePath: "/designprojects/brawl-stars/brawl-stars-image-cover.svg",
-        description:"One of my favorite games is Brawl Stars! These are some of my illustrations and concept art for the game.",
+        description:"Brawl Stars is one of my favorite mobile games! These are some of my illustrations and concept art for the game.",
         imagePaths: [
             "/designprojects/brawl-stars/brawl-stars-image-cover.svg",
             "/designprojects/brawl-stars/brawl-stars-image-1.svg",
@@ -435,7 +435,7 @@ export const digitalArtProjectsContent: DigitalArtProject[] = [
     {
         title: "Disney Fanart Concepts",
         coverImagePath: "/designprojects/disney/disney-image-cover.svg",
-        description:"I am a huge fan of Disney since young. Their work has always been amazing, and I love their combination of animation and storytelling.",
+        description:"I am a huge fan of Disney since young. I love their illustrations, animations, and storytelling. These are some my fanart from a few of my favorite Disney movies.",
         imagePaths: [
             "/designprojects/disney/disney-image-cover.svg",
             "/designprojects/disney/disney-image-1.svg",
@@ -447,7 +447,7 @@ export const digitalArtProjectsContent: DigitalArtProject[] = [
     {
         title: "The Little Fruits",
         coverImagePath: "/designprojects/the-little-fruits/the-little-fruits-image-cover.svg",
-        description:"Fruits with a personality! I drew this family of cute fruits where each are unique.",
+        description:"Fruits with personalities! I drew this family of cute fruits where each brings something special to the family.",
         imagePaths: [
             "/designprojects/the-little-fruits/the-little-fruits-image-cover.svg",
             "/designprojects/the-little-fruits/the-little-fruits-image-1.svg",
@@ -461,7 +461,7 @@ export const digitalArtProjectsContent: DigitalArtProject[] = [
 export const uxDesignProjectsContent : ProjectWithImage[] = [
     {
         title: "CampusCollab",
-        description: "Students in NUS are often engaged in academic work and projects that require us to understand the perspectives of others. However, the process of recruiting external participation is difficult. Thus, we designed a CampusCollab, a gamified mobile application that is designed to connect NUS students for recruitment of participants for surveys and studies.",
+        description: "Students in NUS are often engaged in academic work and projects that require us to understand the perspectives of others. However, the process of recruiting external participation is difficult. Thus, we designed CampusCollab, a gamified mobile application that connects NUS students for recruitment of participants for surveys and studies.",
         imagePath: "/designprojects/ux/campuscollab.webp",
         resourceLinks: [
             {
@@ -476,7 +476,7 @@ export const uxDesignProjectsContent : ProjectWithImage[] = [
     },
     {
         title: "Closetlogue",
-        description: "Youth find it difficult to always be able to make good outfit choices where the process of choosing what to wear is more complex than what many of us think. Thus, we set out to create a digital interface to simplify the process of outfit selection, so that dressing well can be hassle and stress-free.",
+        description: "Youths find it difficult to always be able to make good outfit choices where the process of choosing what to wear is more complex than what many of us think. Thus, we set out to create a digital interface to simplify the process of outfit selection, so that dressing well can be hassle and stress-free.",
         imagePath: "/designprojects/ux/closetlogue.webp",
         resourceLinks: [
             {
@@ -491,7 +491,7 @@ export const uxDesignProjectsContent : ProjectWithImage[] = [
     },
     {
         title: "ShareCar",
-        description: "For the design of a mobile car sharing system, there are 2 important concerns for the car owners. Firstly, they want to rent their car to earn money when they are not using their cars. Secondly, they want to ensure that the customer takes good care of their cars. I designed ShareCar to navigate around these two concerns.",
+        description: "For the design of a mobile car sharing system, there are 2 important concerns for car owners. Firstly, they want to rent their cars to earn money when they are not using them. Secondly, they want to ensure that the customer takes good care of their cars. I designed ShareCar to navigate around these two concerns.",
         imagePath: "/designprojects/ux/sharecar.webp",
         resourceLinks: [
             {
@@ -543,9 +543,9 @@ export const communityServicesContent : ServiceExperience[] = [
         description: "Volunteered at nutrition workshops held for seniors at THK Ang Mo Kio to learn about healthy eating habits."
     },
     {
-        role: "Build for Good: Tech Made Simple with OGP Community",
+        role: " OGP Community",
         date: "Oct 26",
-        description: "Interacted and taught seniors at Pek Kio Community Centre how to use Google Gemini and Google Translate."
+        description: "Taught seniors how to use Google Gemini and Google Translate, as part of the Build for Good: Tech Made Simple program held at Pek Kio Community Centre."
     },
     {
         role: "The Levelled Field",
@@ -553,9 +553,9 @@ export const communityServicesContent : ServiceExperience[] = [
         description: "Supported learners with intellectual disabilities in ChatGPT lessons."
     },
     {
-        role: "Project RAYS with Rare Disorders Society Singapore",
+        role: "Rare Disorders Society Singapore",
         date: "Jun 25",
-        description: "Befriended individuals with rare disorders for arts and game sessions.",
+        description: "Befriended individuals with rare disorders for arts and game sessions, as part of Project RAYS.",
     },
     {
         role: "Care Corner",
