@@ -2,7 +2,8 @@
  * Typescript file that contains the text content to be displayed in the site
  */
 
-import { Experience, CodingProject, ResearchProject, DigitalArtProject, ServiceExperience } from "./types";
+import { Experience, ProjectWithImage, ResearchProject, DigitalArtProject, ServiceExperience } from "./types";
+
 
 export const experiencesContent: Experience[] = [
     {
@@ -94,7 +95,7 @@ export const recognitionsContent : string[] = [
     "National Youth Achievement Award (Gold): NYAA"
 ];
 
-export const codingProjectsContent : CodingProject[] = [
+export const codingProjectsContent : ProjectWithImage[] = [
     {
         title: "Just Yap!",
         description: "Singaporeans often complain on online social media platforms. However, these platforms are often oversaturated with irrelevant content. Just Yap! is a web app that uses real-time social media data, AI, and interactive visuals to surface citizen complaints, uncover trends, and help government agencies make citizen-driven decisions.",
@@ -361,6 +362,10 @@ export const researchProjectsContent: ResearchProject[] = [
                 label: "Paper",
                 url: "https://www.sciencedirect.com/science/article/pii/S1071581926002284"
             },
+            {
+                label: "Manuscript",
+                url: "https://drive.google.com/file/d/1emG7aQOfiCs0ZClPCCjRd__MtXJIloGJ/view?usp=sharing"
+            },
             { 
                 label: "Graphic",
                 url: "https://drive.google.com/file/d/1MEYOhWFwN2rrGitn3Eo1itHlrnDgmZub/view?usp=sharing"
@@ -453,7 +458,7 @@ export const digitalArtProjectsContent: DigitalArtProject[] = [
    
 ]
 
-export const uxDesignProjectsContent : CodingProject[] = [
+export const uxDesignProjectsContent : ProjectWithImage[] = [
     {
         title: "CampusCollab",
         description: "Students in NUS are often engaged in academic work and projects that require us to understand the perspectives of others. However, the process of recruiting external participation is difficult. Thus, we designed a CampusCollab, a gamified mobile application that is designed to connect NUS students for recruitment of participants for surveys and studies.",

@@ -14,7 +14,7 @@ export type ResourceLink = {
     url: string;
 };
 
-export type CodingProject = {
+export type ProjectWithImage = {
     title: string;
     description: string;
     imagePath: string;

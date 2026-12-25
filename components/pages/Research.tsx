@@ -10,7 +10,7 @@ import { researchProjectsContent } from "../../lib/content";
 export function Research() {
     return (
         <div className='flex flex-col gap-y-8 py-1 px-3'>
-            <p className='text-zinc-600'>My research explores AI in vulnerable communities, particularly older adults and children. I am interested in understanding how AI can be designed and leveraged to benefit these communities, while criticially examining the risks and challenges it may introduce.</p>
+            <h3 className='text-zinc-600'>My research explores AI in vulnerable communities, particularly older adults and children. I am interested in understanding how AI can be designed and leveraged to benefit these communities, while criticially examining the risks and challenges it may introduce.</h3>
 
             <h6 className={`${commonStyles.contentText} font-semibold`}>My Research Projects</h6>
 
