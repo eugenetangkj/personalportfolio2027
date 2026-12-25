@@ -11,8 +11,8 @@ const inter = Inter({
   display: "swap",
 });
 
-
 export const metadata: Metadata = {
+	metadataBase: new URL('https://www.eugenetangkj.com/'),
 	title: "Eugene Tang KangJie",
 	description: "Eugene's portfolio",
 };
