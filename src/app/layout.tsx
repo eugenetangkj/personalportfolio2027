@@ -15,10 +15,14 @@ export const metadata: Metadata = {
     metadataBase: new URL("https://www.eugenetangkj.com"),
 
     title: "Eugene Tang KangJie",
-    description: "Hi! I am Eugene, a software engineer and human-computer interaction (HCI) researcher, whose work lies in the intersection of technology, design, and social science. I am interested in how technology can be thoughtfully designed to address real-world needs and challenges.",
-
+    description: "Hi! I am Eugene, a software engineer and human-computer interaction (HCI) researcher.",
     alternates: {
         canonical: "/",
+    },
+	openGraph: {
+        url: "/",
+        siteName: "Eugene Tang KangJie",
+        type: "website",
     },
 };
 
