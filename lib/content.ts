@@ -520,19 +520,19 @@ export const uxDesignProjectsContent : ProjectWithImage[] = [
 
 export const academicServicesContent : ServiceExperience[] = [
     {
-        role: "Reviewer, DIS 2026",
+        role: "DIS 2026",
         date: "Mar 26",
         description: "Reviewed submissions on ageing for DIS 2026, and was awarded Special Recognition for Outstanding Review."
     },
     {
-        role: "Teaching Assistant, National University of Singapore CS4218 Software Testing",
+        role: "National University of Singapore CS4218 Software Testing",
         date: "Jan 25 - May 25",
         description: "Assisted in grading coursework for 150 students, enhanced course materials, including tutorial questions and lecture slides, and actively supported student learning by responding to queries.",
     },
     {
-        role: "Advisor, National University of Singapore CP2106 Independent Software Development Project",
+        role: "National University of Singapore CP2106 Independent Software Development Project",
         date: "Jan 25 - May 25",
-        description: "Mentored 11 teams of Year 1 undergraduates over a 3-month software engineering project. I enabled all teams to successfully complete the programme with 3 teams achieving Artemis (Extreme), the highest level of distinction. In recognition of my contributions, I was honoured with the Best Advisor Award.",
+        description: "Advised and mentored 11 teams of Year 1 undergraduates over a 3-month software engineering project. I enabled all teams to successfully complete the programme with 3 teams achieving Artemis (Extreme), the highest level of distinction. In recognition of my contributions, I was honoured with the Best Advisor Award.",
     }
 ]
 
