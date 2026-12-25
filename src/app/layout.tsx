@@ -12,9 +12,25 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-	metadataBase: new URL('https://www.eugenetangkj.com/'),
-	title: "Eugene Tang KangJie",
-	description: "Eugene's portfolio",
+    metadataBase: new URL("https://www.eugenetangkj.com"),
+
+    title: "Eugene Tang KangJie",
+    description: "Eugene's portfolio",
+
+    openGraph: {
+        title: "Eugene Tang KangJie",
+        description: "Eugene's portfolio",
+        url: "https://www.eugenetangkj.com",
+        siteName: "Eugene Tang KangJie",
+        locale: "en_SG",
+        type: "website",
+    },
+
+    twitter: {
+        card: "summary_large_image",
+        title: "Eugene Tang KangJie",
+        description: "Eugene's portfolio",
+    },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
