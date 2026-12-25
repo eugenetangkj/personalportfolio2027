@@ -451,3 +451,63 @@ export const digitalArtProjectsContent: DigitalArtProject[] = [
  
    
 ]
+
+export const uxDesignProjectsContent : CodingProject[] = [
+    {
+        title: "CampusCollab",
+        description: "Students in NUS are often engaged in academic work and projects that require us to understand the perspectives of others. However, the process of recruiting external participation is difficult. Thus, we designed a CampusCollab, a gamified mobile application that is designed to connect NUS students for recruitment of participants for surveys and studies.",
+        imagePath: "/designprojects/ux/campuscollab.webp",
+        resourceLinks: [
+            {
+                label: "Figma",
+                url: "https://www.figma.com/proto/XM2FUlYNmmueSCpvl3NBco/Hi-Fidelity-Prototype-Draft-4?page-id=0%3A1&type=design&node-id=317-8392&viewport=10321%2C1420%2C0.96&t=DpBBt0jDZ9ae7zzp-1&scaling=scale-down&starting-point-node-id=317%3A8392&show-proto-sidebar=1&mode=design"
+            },
+            {
+                label: "Report",
+                url: "https://drive.google.com/file/d/1sZXfgF9J-gjk8yYb53cxMJgppY1Nz8_-/view?usp=sharing"
+            }
+        ]
+    },
+    {
+        title: "Closetlogue",
+        description: "Youth find it difficult to always be able to make good outfit choices where the process of choosing what to wear is more complex than what many of us think. Thus, we set out to create a digital interface to simplify the process of outfit selection, so that dressing well can be hassle and stress-free.",
+        imagePath: "/designprojects/ux/closetlogue.webp",
+        resourceLinks: [
+            {
+                label: "Figma",
+                url: "https://www.figma.com/proto/WP2tj31qhJKM5NbFqecc9I/CS3240-Group-11-G3-High-Fidelity-Prototype?page-id=0%3A1&type=design&node-id=1-3007&viewport=652%2C400%2C0.04&t=1FpJpuswkiqnPkMS-1&scaling=scale-down&starting-point-node-id=1%3A3007&show-proto-sidebar=1&mode=design"
+            },
+            {
+                label: "Website",
+                url: "https://project0902.wixsite.com/closetlogue"
+            }
+        ]
+    },
+    {
+        title: "ShareCar",
+        description: "For the design of a mobile car sharing system, there are 2 important concerns for the car owners. Firstly, they want to rent their car to earn money when they are not using their cars. Secondly, they want to ensure that the customer takes good care of their cars. I designed ShareCar to navigate around these two concerns.",
+        imagePath: "/designprojects/ux/sharecar.webp",
+        resourceLinks: [
+            {
+                label: "Figma",
+                url: "https://www.figma.com/proto/Z5NYAwaHV62sMLTeLvrIdv/ShareCar?page-id=0%3A1&node-id=1%3A2&starting-point-node-id=1%3A2&scaling=scale-down"
+            },
+            {
+                label: "Report",
+                url: "https://drive.google.com/file/d/1UBxyh1g8bX6E4rND1yOop-IeGyJmk6fH/view"
+            }
+        ]
+    },
+    {
+        title: "Brand Guide for Dinosaur Illustrator",
+        description: "How might we design a brand guide for a specific persona? In this project, I explore a brand guide created for a persona who specialises in creating dinosaur art for children's publications. Software used include Adobe Illustrator, Adobe Photoshop, and Adobe InDesign.",
+        imagePath: "/designprojects/ux/dinosaur-brand-guide.webp",
+        resourceLinks: [
+            {
+                label: "Graphic",
+                url: "https://drive.google.com/file/d/13KjEDrpH8Cr0SIy8m-D9RgDj0qv4i8mP/view?usp=sharing"
+            },
+        ]
+    },
+    
+]

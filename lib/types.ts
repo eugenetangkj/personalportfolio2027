@@ -35,3 +35,10 @@ export type DigitalArtProject = {
     description: string;
     imagePaths: string[];
 }
+
+export type UXDesignProject = {
+    title: string;
+    description: string;
+    imagePath: string;
+    resourceLinks: ResourceLink[];
+}
