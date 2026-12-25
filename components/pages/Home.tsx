@@ -20,9 +20,9 @@ export function Home() {
 
                 {/* Social links that only appear for md and below */}
                 <div className={`flex pl-3 ${commonStyles.hyperlinkContainer} text-sm pl-0! md:hidden`}>
-                    <Link href="https://www.linkedin.com/in/eugenetangkj/" className={commonStyles.hyperlink} target="_blank">LinkedIn <span>↗</span></Link>
+                    <Link href="https://www.linkedin.com/in/eugenetangkj/" className={commonStyles.hyperlink} target="_blank">LinkedIn <span>↗︎</span></Link>
 
-                    <Link href="mailto:eugenetangkangjie@gmail.com" className={commonStyles.hyperlink} target="_blank">Get in touch <span>↗</span></Link>
+                    <Link href="mailto:eugenetangkangjie@gmail.com" className={commonStyles.hyperlink} target="_blank">Get in touch <span>↗︎</span></Link>
                 </div>
             </div>
 

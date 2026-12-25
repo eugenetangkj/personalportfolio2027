@@ -35,7 +35,7 @@ export function Experience() {
                                             <div className={`${commonStyles.hyperlinkContainer}`}>
                                                 { experience.resourceLinks?.map((resourceLink) => {
                                                     return (
-                                                        <Link href={ resourceLink.url} className={`${ commonStyles.hyperlink } w-fit text-sm`} target="_blank" key={ resourceLink.label }>{resourceLink.label} <span>↗</span></Link>
+                                                        <Link href={ resourceLink.url} className={`${ commonStyles.hyperlink } w-fit text-sm`} target="_blank" key={ resourceLink.label }>{resourceLink.label} <span>↗︎</span></Link>
                                                     )
                                                 })}
                                             </div>

@@ -89,7 +89,7 @@ export default function Sidebar() {
                     className={commonStyles.hyperlink}
                     target="_blank"
                 >
-                    LinkedIn <span>↗</span>
+                    LinkedIn <span>↗︎</span>
                 </Link>
 
                 <Link
@@ -97,7 +97,7 @@ export default function Sidebar() {
                     className={commonStyles.hyperlink}
                     target="_blank"
                 >
-                    Get in touch <span>↗</span>
+                    Get in touch <span>↗︎</span>
                 </Link>
             </div>
         </aside>

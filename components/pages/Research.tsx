@@ -39,7 +39,7 @@ export function Research() {
                                         <div className={`${commonStyles.hyperlinkContainer}`}>
                                             { project.resourceLinks?.map((resourceLink) => {
                                                     return (
-                                                        <Link href={ resourceLink.url} className={`${ commonStyles.hyperlink } w-fit text-sm`} target="_blank" key={ resourceLink.label }>{resourceLink.label} <span>↗</span></Link>
+                                                        <Link href={ resourceLink.url} className={`${ commonStyles.hyperlink } w-fit text-sm`} target="_blank" key={ resourceLink.label }>{resourceLink.label} <span>↗︎</span></Link>
                                                     )
                                                 })}
                                         </div>
