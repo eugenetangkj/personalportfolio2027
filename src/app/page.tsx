@@ -30,12 +30,6 @@ export default function Page() {
 		const updatePage = () => {
 			const hash = window.location.hash.slice(1);
 			setCurrentPage(hash || "home");
-
-			//Scroll to the top
-			window.scrollTo({
-            	top: 0,
-            	behavior: "smooth"
-        	});
 		}
 
 		//Runs once when the component mounts
@@ -50,6 +44,17 @@ export default function Page() {
 		}
 	}, []);
 
+
+	//Effect to scroll up to the page when change tabs
+	useEffect(() => {
+		window.scrollTo({
+			top: 0,
+			left: 0,
+			behavior: "instant"
+		});
+	}, [currentPage]);
+
+	
 	//Return the component
 	return (
 		<main>
